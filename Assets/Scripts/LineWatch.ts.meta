@@ -1,0 +1,83 @@
+- !<AssetImportMetadata/5668442c-2f68-4cac-9885-7c1e6f981d6b>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> d6b33d2f-0cba-41c6-bda5-edae8b2cc36a
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> d6b33d2f-0cba-41c6-bda5-edae8b2cc36a
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 07142a30-1edc-430b-a926-cfcdd5695453
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/07142a30-1edc-430b-a926-cfcdd5695453>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 5f4cb585-b225-413a-8898-75e52e3c75e8
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    addAnchor: false
+    camera: false
+    demoAnchor: false
+    demoMode: false
+    expiredChime: false
+    readyChime: false
+    slot1: false
+    slot2: false
+    slot3: false
+    statusAnchor: false
+    summaryAnchor: false
+    tableAnchor: false
+    unlit: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - camera: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      unlit: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      tableAnchor: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      addAnchor: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      slot1: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      slot2: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      slot3: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      statusAnchor: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      demoAnchor: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      summaryAnchor: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      readyChime: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      expiredChime: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      demoMode: true
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input SceneObject camera
+    - // @input Asset.Material unlit
+    - // @input SceneObject tableAnchor
+    - // @input SceneObject addAnchor
+    - // @input SceneObject slot1
+    - // @input SceneObject slot2
+    - // @input SceneObject slot3
+    - // @input SceneObject statusAnchor
+    - // @input SceneObject demoAnchor
+    - // @input SceneObject summaryAnchor
+    - // @input Asset.AudioTrackAsset readyChime
+    - // @input Asset.AudioTrackAsset expiredChime
+    - '// @input bool demoMode = true {"hint":"15 / 25 second timers. Off uses the real 15 / 20 minute times."}'

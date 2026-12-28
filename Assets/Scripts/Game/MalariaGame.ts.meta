@@ -1,0 +1,71 @@
+- !<AssetImportMetadata/c7e16d6a-6b6d-4680-b8df-a91ec8693df7>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> bf6e724e-85b4-489b-aacc-b830aa3fbfc1
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> bf6e724e-85b4-489b-aacc-b830aa3fbfc1
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 601c494e-d55a-46f1-9ecc-35b10a945c64
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/601c494e-d55a-46f1-9ecc-35b10a945c64>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: e6bfbbdd-cc0f-4ab8-a1d0-656a442fbad9
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    cardSound: false
+    dropSound: false
+    grabSound: false
+    nudgeSound: false
+    prickSound: false
+    shaded: false
+    sharpsSound: false
+    successSound: false
+    unlit: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - shaded: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      unlit: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      grabSound: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      dropSound: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      prickSound: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      sharpsSound: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      cardSound: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      successSound: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      nudgeSound: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input Asset.Material shaded
+    - // @input Asset.Material unlit
+    - // @input Asset.AudioTrackAsset grabSound
+    - // @input Asset.AudioTrackAsset dropSound
+    - // @input Asset.AudioTrackAsset prickSound
+    - // @input Asset.AudioTrackAsset sharpsSound
+    - // @input Asset.AudioTrackAsset cardSound
+    - // @input Asset.AudioTrackAsset successSound
+    - // @input Asset.AudioTrackAsset nudgeSound
